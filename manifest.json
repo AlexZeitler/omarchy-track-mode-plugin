@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "alexzeitler.track-mode",
+  "name": "Track Mode",
+  "version": "0.1.0",
+  "author": "Alexander Zeitler",
+  "license": "MIT",
+  "description": "Turns off the Omarchy conveniences a tiling purist does not need: the dock, the floating and scrolling layouts, and floating windows.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Track Mode",
+    "description": "Shows what track mode turns off, with a switch to turn it on and off.",
+    "category": "Compositor",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
